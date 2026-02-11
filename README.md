@@ -1,0 +1,2 @@
+# Meta-Ad-Transparency-Regional-Visibility-Advertiser-Performance-Dashboard
+This project presents a comprehensive Business Intelligence dashboard that analyzes advertiser performance and regional visibility patterns using Meta's Ad Library data for the UK market over a 90-day period. The dashboard provides actionable insights into advertising efficiency, regional CPM variations, and spend optimization opportunities.
